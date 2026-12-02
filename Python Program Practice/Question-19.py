@@ -31,4 +31,3 @@ while True:
 
 print(sorted(l, key=itemgetter(0,1,2)))
 
-help(itemgetter)
